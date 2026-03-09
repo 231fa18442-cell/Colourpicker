@@ -1,0 +1,5 @@
+{
+  "name": "Color Picker Tool",
+  "description": "A modern and responsive color picker tool to select, preview, and copy HEX and RGB color codes.",
+  "requestFramePermissions": []
+}
